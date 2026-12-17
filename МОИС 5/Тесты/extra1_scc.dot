@@ -1,0 +1,12 @@
+digraph G {
+  label="Доп.1 — две изолированные SCC";
+  node [shape=circle];
+  c [style=filled, fillcolor=lightblue];
+  d [style=filled, fillcolor=lightblue];
+  a [style=filled, fillcolor=lightgreen];
+  b [style=filled, fillcolor=lightgreen];
+  a -> b;
+  b -> a;
+  c -> d;
+  d -> c;
+}

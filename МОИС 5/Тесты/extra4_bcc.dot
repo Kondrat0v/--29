@@ -1,0 +1,14 @@
+graph G {
+  label="Доп.4 — дерево с мостами";
+  node [shape=circle];
+  b [style=filled, fillcolor=red];
+  c [style=filled, fillcolor=red];
+  e [style=filled, fillcolor=red];
+  f [style=filled, fillcolor=red];
+  a -- b [color=red, penwidth=2.0, style=dashed];
+  b -- c [color=red, penwidth=2.0, style=dashed];
+  c -- d [color=red, penwidth=2.0, style=dashed];
+  c -- e [color=red, penwidth=2.0, style=dashed];
+  e -- f [color=red, penwidth=2.0, style=dashed];
+  f -- g [color=red, penwidth=2.0, style=dashed];
+}

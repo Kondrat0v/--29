@@ -1,0 +1,14 @@
+graph G {
+  label="G2 (вариант 5)";
+  node [shape=circle];
+  c [style=filled, fillcolor=red];
+  e [style=filled, fillcolor=red];
+  a -- b;
+  a -- c;
+  b -- c;
+  c -- d [color=red, penwidth=2.0, style=dashed];
+  c -- e [color=red, penwidth=2.0, style=dashed];
+  e -- f;
+  e -- g;
+  f -- g;
+}

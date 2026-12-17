@@ -1,0 +1,13 @@
+graph G {
+  label="Доп.3 — песочные часы";
+  node [shape=circle];
+  c [style=filled, fillcolor=red];
+  d [style=filled, fillcolor=red];
+  a -- b;
+  a -- c;
+  b -- c;
+  c -- d [color=red, penwidth=2.0, style=dashed];
+  d -- e;
+  d -- f;
+  e -- f;
+}

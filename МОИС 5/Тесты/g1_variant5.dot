@@ -1,0 +1,19 @@
+digraph G {
+  label="G1 (вариант 5)";
+  node [shape=circle];
+  a [style=filled, fillcolor=lightblue];
+  b [style=filled, fillcolor=lightblue];
+  c [style=filled, fillcolor=lightblue];
+  d [style=filled, fillcolor=lightblue];
+  e [style=filled, fillcolor=lightgreen];
+  f [style=filled, fillcolor=lightgreen];
+  g [style=filled, fillcolor=lightgreen];
+  a -> d;
+  b -> a;
+  c -> b;
+  d -> c;
+  d -> e;
+  e -> f;
+  f -> g;
+  g -> e;
+}
